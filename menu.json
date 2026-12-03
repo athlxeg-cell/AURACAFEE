@@ -4273,6 +4273,45 @@
       "video_url": "",
       "visible": true,
       "featured": false
+    },
+    {
+      "id": "item-1796309000718",
+      "category": "main-dishes",
+      "name_en": "Beef & Onion Tagine",
+      "name_ar": "طاجن لحمة بالبصل",
+      "description_en": "Tender beef chunks slow-cooked with onions and a special blend of spices for a rich, authentic oriental flavor.",
+      "description_ar": "قطع لحم طرية مطهوة ببطء مع البصل وتتبيلة مميزة، لتمنحك مذاقًا غنيًا ونكهة شرقية أصيلة.",
+      "price": 645,
+      "image": "",
+      "video_url": "",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "item-1796309073097",
+      "category": "main-dishes",
+      "name_en": "Shrimp Fajitas",
+      "name_ar": "فاهيتا الجمبري",
+      "description_en": "Perfectly seasoned shrimp sautéed with colorful bell peppers, onions, and a signature fajita spice blend.",
+      "description_ar": "جمبري متبل بعناية، مشوح مع الفلفل الملون والبصل وخلطة توابل الفاهيتا المميزة.",
+      "price": 690,
+      "image": "",
+      "video_url": "",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "item-1796309136656",
+      "category": "main-dishes",
+      "name_en": "Kofta & Tahini Tagine",
+      "name_ar": "طاجن كفتة بالطحينة",
+      "description_en": "Oriental-spiced kofta oven-baked in a rich, creamy tahini sauce.",
+      "description_ar": "كفتة متبلة بتوابل شرقية، مطهوة بالفرن مع صوص الطحينة الكريمي الغني بالنكهة.",
+      "price": 645,
+      "image": "",
+      "video_url": "",
+      "visible": true,
+      "featured": false
     }
   ]
 }
