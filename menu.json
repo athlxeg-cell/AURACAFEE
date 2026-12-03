@@ -694,7 +694,7 @@
       "price": 495,
       "image": "/images/ami01424.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 71%",
       "image_zoom": "1.00"
@@ -4285,7 +4285,9 @@
       "image": "",
       "video_url": "",
       "visible": true,
-      "featured": false
+      "featured": false,
+      "image_position": "50% 50%",
+      "image_zoom": "1.00"
     },
     {
       "id": "item-1796309073097",
@@ -4295,10 +4297,12 @@
       "description_en": "Perfectly seasoned shrimp sautéed with colorful bell peppers, onions, and a signature fajita spice blend.",
       "description_ar": "جمبري متبل بعناية، مشوح مع الفلفل الملون والبصل وخلطة توابل الفاهيتا المميزة.",
       "price": 690,
-      "image": "",
+      "image": "/images/dsc05860.jpg",
       "video_url": "",
       "visible": true,
-      "featured": false
+      "featured": false,
+      "image_position": "74% 100%",
+      "image_zoom": "1.00"
     },
     {
       "id": "item-1796309136656",
@@ -4308,10 +4312,12 @@
       "description_en": "Oriental-spiced kofta oven-baked in a rich, creamy tahini sauce.",
       "description_ar": "كفتة متبلة بتوابل شرقية، مطهوة بالفرن مع صوص الطحينة الكريمي الغني بالنكهة.",
       "price": 645,
-      "image": "",
+      "image": "/images/dsc05834.jpg",
       "video_url": "",
       "visible": true,
-      "featured": false
+      "featured": false,
+      "image_position": "43% 100%",
+      "image_zoom": "1.00"
     }
   ]
 }
