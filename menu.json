@@ -107,14 +107,6 @@
       "visible": true
     },
     {
-      "id": "calzone-sandwichs",
-      "name_en": "CALZONE SANDWICHS",
-      "name_ar": "كاليزوني ساندويتش",
-      "image": "/images/dsc09915.jpg",
-      "section": "main-menu",
-      "visible": true
-    },
-    {
       "id": "mnakish",
       "name_en": "MANAKISH",
       "name_ar": "مناقيش",
@@ -926,7 +918,7 @@
     },
     {
       "id": "item-1781312173067-urg",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Mixed Cheese Calzone",
       "name_ar": "مكس تشيز",
       "description_en": "Mozzarella | Halloumi | Roumy Cheese | Parmesan",
@@ -941,7 +933,7 @@
     },
     {
       "id": "item-1781312173067-jm8",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Extra Mixed Cheese Calzone",
       "name_ar": "مكس تشيز اكسترا",
       "description_en": "Mozzarella | Halloumi | Roquefort | Parmesan",
@@ -956,7 +948,7 @@
     },
     {
       "id": "item-1781312173067-laa",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Hot Honey Pepperoni Calzone",
       "name_ar": "هون هاني ببيروني",
       "description_en": "",
@@ -971,7 +963,7 @@
     },
     {
       "id": "item-1781312173067-5jt",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Crispy Chicken Calzone",
       "name_ar": "كرانشي تشكن",
       "description_en": "Crispy chicken breast pieces with lettuce and cocktail sauce.",
@@ -986,7 +978,7 @@
     },
     {
       "id": "item-1781312173067-lom",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Chicken Ranch Calzone",
       "name_ar": "تشكن رانش",
       "description_en": "Crispy chicken breast pieces with lettuce, ranch sauce, and smoked turkey slices.",
@@ -1001,7 +993,7 @@
     },
     {
       "id": "item-1781312173067-6pn",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Grilled Chicken Calzone",
       "name_ar": "جريلد تشكن",
       "description_en": "",
@@ -1016,7 +1008,7 @@
     },
     {
       "id": "item-1781312173067-zna",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Grilled Chicken & Avocado Calzone",
       "name_ar": "جريلد تشكن افوكادو",
       "description_en": "Grilled chicken breast pieces with lettuce, avocado, and Parmesan cheese.",
@@ -1031,7 +1023,7 @@
     },
     {
       "id": "item-1781312173067-oow",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Lebanese Sausage & Mozzarella Calzone",
       "name_ar": "شجق اللبناني بالموزريلا",
       "description_en": "",
@@ -1046,7 +1038,7 @@
     },
     {
       "id": "item-1781312173067-0y3",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Chicken Fajita Calzone",
       "name_ar": "تشكن فاهيتا",
       "description_en": "",
@@ -1061,7 +1053,7 @@
     },
     {
       "id": "item-1781312173067-tra",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Beef Fajita Calzone",
       "name_ar": "بيف فاهيتا",
       "description_en": "",
