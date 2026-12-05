@@ -588,11 +588,13 @@
       "name_ar": "كفتة مشوية",
       "description_en": "500g of grilled Kofta, served with grilled vegetables, roasted corn, grilled pineapple, Muhammara bread, garlic sauce, and tahini.",
       "description_ar": "500 غرام من الكفتة المشوية، يُقدَّم مع الخضار المشوية والذرة والأناناس المشويين، وخبز المحمرة والتومية والطحينة.",
-      "price": 640,
+      "price": 665,
       "image": "",
       "video_url": "",
       "visible": true,
-      "featured": false
+      "featured": false,
+      "image_position": "50% 50%",
+      "image_zoom": "1.00"
     },
     {
       "id": "item-1781312173067-ndj",
@@ -3776,11 +3778,13 @@
       "name_ar": "وجبة الريش",
       "description_en": "550g of grilled lamb chops, served with grilled vegetables, toasted bread, grilled corn, and grilled pineapple.",
       "description_ar": "550 جم من ريش اللحم المشوية، تُقدّم مع الخضار المشوية، العيش المحمّر، الذرة المشوية والأناناس المشوي.",
-      "price": 890,
+      "price": 895,
       "image": "",
       "video_url": "",
       "visible": true,
-      "featured": false
+      "featured": false,
+      "image_position": "50% 50%",
+      "image_zoom": "1.00"
     },
     {
       "id": "item-1786987710658",
@@ -3804,11 +3808,13 @@
       "name_ar": "كباب مشوي",
       "description_en": "500g of grilled Kebab, served with grilled vegetables, roasted corn, grilled pineapple, Muhammara bread, garlic sauce, and tahini.",
       "description_ar": "500 غرام من الكباب المشوي، يُقدَّم مع الخضار المشوية والذرة والأناناس المشويين، وخبز المحمرة والتومية والطحينة.",
-      "price": 780,
+      "price": 855,
       "image": "",
       "video_url": "",
       "visible": true,
-      "featured": false
+      "featured": false,
+      "image_position": "50% 50%",
+      "image_zoom": "1.00"
     },
     {
       "id": "item-1788895771297",
@@ -4042,7 +4048,7 @@
       "name_ar": "شواية ميكس جريل _ 4 افراد",
       "description_en": "A generous 2.3 kg mixed grill platter featuring Shish, Kofta, Lamb Fat and Kebab, served with 2 grilled chicken breasts, grilled vegetables, pineapple and corn, alongside garlic sauce, tahini and French fries.",
       "description_ar": "تشكيلة مشاوي مشكلة بوزن إجمالي 2.3 كجم، تضم الشيش والكفتة واللية والكباب، مع 2 صدر دجاج مشوي، وتُقدم مع الخضار المشوية والأناناس والذرة المشوية، إلى جانب التومية والطحينة والبطاطس المقلية.",
-      "price": 2399,
+      "price": 2599,
       "image": "/images/ami01519.jpg",
       "video_url": "",
       "visible": true,
@@ -4057,7 +4063,7 @@
       "name_ar": "ميكس لحوم _ 4 افراد",
       "description_en": "A generous 2.25 kg mixed meat grill platter featuring Kofta, Kebab, Lamb Fat, Tarb and Lamb Chops, served with grilled vegetables, pineapple and corn, alongside garlic sauce, tahini and French fries.",
       "description_ar": "تشكيلة مشاوي لحوم فاخرة بوزن إجمالي 2.25 كجم، تضم الكفتة والكباب واللية والطرب والريش، مع الخضار المشوية والأناناس والذرة المشوية، وتُقدم مع التومية والطحينة والبطاطس المقلية.",
-      "price": 2985,
+      "price": 3290,
       "image": "/images/ami01486.jpg",
       "video_url": "",
       "visible": true,
