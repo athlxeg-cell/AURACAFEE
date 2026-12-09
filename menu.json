@@ -42,11 +42,11 @@
     {
       "id": "delivery",
       "name_en": "Delivery",
-      "name_ar": "توصيل",
+      "name_ar": "منيو التوصيل",
       "description_en": "Order from home — same great taste, delivered to you",
       "description_ar": "اطلب من المنزل — نفس الطعم الرائع يوصلك",
       "image": "",
-      "visible": false
+      "visible": true
     }
   ],
   "categories": [
