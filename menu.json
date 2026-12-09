@@ -68,10 +68,10 @@
     },
     {
       "id": "appetizers",
-      "name_en": "APPETIZERS",
-      "name_ar": "المقبلات",
+      "name_en": "Appetizers",
+      "name_ar": "مقبلات",
       "image": "/images/dsc05849.jpg",
-      "section": "main-menu",
+      "section": "delivery",
       "visible": true
     },
     {
@@ -79,15 +79,15 @@
       "name_en": "BBQ",
       "name_ar": "المشويات",
       "image": "/images/ami01454.jpg",
-      "section": "main-menu",
+      "section": "delivery",
       "visible": true
     },
     {
       "id": "main-dishes",
       "name_en": "MAIN DISHES",
-      "name_ar": "الاطباق الرئيسية",
+      "name_ar": "الوجبات الرئيسية",
       "image": "/images/ami01418.jpg",
-      "section": "main-menu",
+      "section": "delivery",
       "visible": true
     },
     {
@@ -103,15 +103,7 @@
       "name_en": "PIZZA",
       "name_ar": "بيتزا",
       "image": "/images/whatsapp-image-2026-06-15-at-2.48.03-am.jpeg",
-      "section": "main-menu",
-      "visible": true
-    },
-    {
-      "id": "calzone-sandwichs",
-      "name_en": "CALZONE SANDWICHS",
-      "name_ar": "كاليزوني ساندويتش",
-      "image": "/images/dsc09915.jpg",
-      "section": "main-menu",
+      "section": "delivery",
       "visible": true
     },
     {
@@ -195,14 +187,6 @@
       "visible": true
     },
     {
-      "id": "ice-cream",
-      "name_en": "ICE CREAM",
-      "name_ar": "ايس كريم",
-      "image": "/images/whatsapp-image-2026-06-18-at-5.10.32-pm.jpeg",
-      "section": "main-menu",
-      "visible": true
-    },
-    {
       "id": "breakfast-dishes",
       "name_en": "BREAKFAST DISHES",
       "name_ar": "اطباق الفطار",
@@ -219,19 +203,11 @@
       "visible": true
     },
     {
-      "id": "calzone-breakfast",
-      "name_en": "CALZONE BREAKFAST",
-      "name_ar": "كاليزوني",
-      "image": "/images/dsc09915.jpg",
-      "section": "breakfast",
-      "visible": true
-    },
-    {
       "id": "manakish",
       "name_en": "MANAKISH",
       "name_ar": "مناقيش",
       "image": "/images/whatsapp-image-2026-06-17-at-7.11.50-pm.jpeg",
-      "section": "breakfast",
+      "section": "delivery",
       "visible": true
     },
     {
@@ -928,7 +904,7 @@
     },
     {
       "id": "item-1781312173067-urg",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Mixed Cheese Calzone",
       "name_ar": "مكس تشيز",
       "description_en": "Mozzarella | Halloumi | Roumy Cheese | Parmesan",
@@ -943,7 +919,7 @@
     },
     {
       "id": "item-1781312173067-jm8",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Extra Mixed Cheese Calzone",
       "name_ar": "مكس تشيز اكسترا",
       "description_en": "Mozzarella | Halloumi | Roquefort | Parmesan",
@@ -958,7 +934,7 @@
     },
     {
       "id": "item-1781312173067-laa",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Hot Honey Pepperoni Calzone",
       "name_ar": "هون هاني ببيروني",
       "description_en": "",
@@ -973,7 +949,7 @@
     },
     {
       "id": "item-1781312173067-5jt",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Crispy Chicken Calzone",
       "name_ar": "كرانشي تشكن",
       "description_en": "Crispy chicken breast pieces with lettuce and cocktail sauce.",
@@ -988,7 +964,7 @@
     },
     {
       "id": "item-1781312173067-lom",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Chicken Ranch Calzone",
       "name_ar": "تشكن رانش",
       "description_en": "Crispy chicken breast pieces with lettuce, ranch sauce, and smoked turkey slices.",
@@ -1003,7 +979,7 @@
     },
     {
       "id": "item-1781312173067-6pn",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Grilled Chicken Calzone",
       "name_ar": "جريلد تشكن",
       "description_en": "",
@@ -1018,7 +994,7 @@
     },
     {
       "id": "item-1781312173067-zna",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Grilled Chicken & Avocado Calzone",
       "name_ar": "جريلد تشكن افوكادو",
       "description_en": "Grilled chicken breast pieces with lettuce, avocado, and Parmesan cheese.",
@@ -1033,7 +1009,7 @@
     },
     {
       "id": "item-1781312173067-oow",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Lebanese Sausage & Mozzarella Calzone",
       "name_ar": "شجق اللبناني بالموزريلا",
       "description_en": "",
@@ -1048,7 +1024,7 @@
     },
     {
       "id": "item-1781312173067-0y3",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Chicken Fajita Calzone",
       "name_ar": "تشكن فاهيتا",
       "description_en": "",
@@ -1063,7 +1039,7 @@
     },
     {
       "id": "item-1781312173067-tra",
-      "category": "calzone-sandwichs",
+      "category": "",
       "name_en": "Beef Fajita Calzone",
       "name_ar": "بيف فاهيتا",
       "description_en": "",
@@ -2726,7 +2702,7 @@
     },
     {
       "id": "item-1781312173067-cnw",
-      "category": "ice-cream",
+      "category": "",
       "name_en": "Mixed Ice Cream",
       "name_ar": "مكس ايس كريم",
       "description_en": "3 scoops of ice cream topped with whipped cream.",
@@ -2741,7 +2717,7 @@
     },
     {
       "id": "item-1781312173067-v99",
-      "category": "ice-cream",
+      "category": "",
       "name_en": "Mixed Fruit Ice Cream",
       "name_ar": "مكس فروت ايس كريم",
       "description_en": "3 scoops of ice cream topped with whipped cream and seasonal fruits.",
@@ -2754,7 +2730,7 @@
     },
     {
       "id": "item-1781312173067-z41",
-      "category": "ice-cream",
+      "category": "",
       "name_en": "Lotus Moo",
       "name_ar": "لوتس مو",
       "description_en": "3 scoops of Lotus ice cream topped with whipped cream, crushed Lotus biscuits, Lotus sauce, Lotus biscuits, and sweetened condensed milk.",
@@ -2767,7 +2743,7 @@
     },
     {
       "id": "item-1781312173067-ovs",
-      "category": "ice-cream",
+      "category": "",
       "name_en": "Chocolamo",
       "name_ar": "شوكولامو",
       "description_en": "3 scoops of chocolate ice cream topped with whipped cream, Nutella, KitKat biscuits, and sweetened condensed milk.",
@@ -3065,7 +3041,7 @@
     },
     {
       "id": "item-1781316294666-vgz",
-      "category": "calzone-breakfast",
+      "category": "",
       "name_en": "Mixed Cheese Calzone",
       "name_ar": "كاليزوني مكس تشيز",
       "description_en": "",
@@ -3080,7 +3056,7 @@
     },
     {
       "id": "item-1781316294666-u5n",
-      "category": "calzone-breakfast",
+      "category": "",
       "name_en": "Extra Mixed Cheese Calzone",
       "name_ar": "كاليزوني مكس تشيز اكسترا",
       "description_en": "",
@@ -3095,7 +3071,7 @@
     },
     {
       "id": "item-1781316294666-jg4",
-      "category": "calzone-breakfast",
+      "category": "",
       "name_en": "Hot Honey Pepperoni",
       "name_ar": "هوت هاني ببروني",
       "description_en": "",
@@ -3110,7 +3086,7 @@
     },
     {
       "id": "item-1781316294666-4fq",
-      "category": "calzone-breakfast",
+      "category": "",
       "name_en": "Muhammara & Kashkaval Calzone",
       "name_ar": "كالزوني محمرة و قشقوان",
       "description_en": "",
@@ -3125,7 +3101,7 @@
     },
     {
       "id": "item-1781316294666-os5",
-      "category": "calzone-breakfast",
+      "category": "",
       "name_en": "Omelette Calzone",
       "name_ar": "كالزوني اومليت",
       "description_en": "",
@@ -3140,7 +3116,7 @@
     },
     {
       "id": "item-1781316294666-2p0",
-      "category": "calzone-breakfast",
+      "category": "",
       "name_en": "Mozzarella Omelette Calzone",
       "name_ar": "كاليزوني اومليت موزاريلا",
       "description_en": "",
@@ -3155,7 +3131,7 @@
     },
     {
       "id": "item-1781316294666-jmw",
-      "category": "calzone-breakfast",
+      "category": "",
       "name_en": "Spanish Omelette Calzone",
       "name_ar": "كالزوني سبانش اومليت",
       "description_en": "",
@@ -3170,7 +3146,7 @@
     },
     {
       "id": "item-1781316294666-c36",
-      "category": "calzone-breakfast",
+      "category": "",
       "name_en": "Mixed Cold Cuts Calzone",
       "name_ar": "كالزونيميكس لحوم باردة",
       "description_en": "",
@@ -3185,7 +3161,7 @@
     },
     {
       "id": "item-1781316294666-7hq",
-      "category": "calzone-breakfast",
+      "category": "",
       "name_en": "Turkey & Mozzarella Calzone",
       "name_ar": "كالزوني تركي موزاريلا",
       "description_en": "",
@@ -3200,7 +3176,7 @@
     },
     {
       "id": "item-1781316294666-vmm",
-      "category": "calzone-breakfast",
+      "category": "",
       "name_en": "Lebanese Sausage Calzone",
       "name_ar": "كالزوني سجق لبناني",
       "description_en": "",
@@ -3215,7 +3191,7 @@
     },
     {
       "id": "item-1781316294666-1c5",
-      "category": "calzone-breakfast",
+      "category": "",
       "name_en": "Lebanese Sausage & Mozzarella Calzone",
       "name_ar": "كالزوني سجق لبناني مع موزاريلا",
       "description_en": "",
@@ -3230,7 +3206,7 @@
     },
     {
       "id": "item-1781316294666-tx5",
-      "category": "calzone-breakfast",
+      "category": "",
       "name_en": "Grilled Chicken Calzone",
       "name_ar": "كالزوني غريلد تشكن",
       "description_en": "",
@@ -3245,7 +3221,7 @@
     },
     {
       "id": "item-1781316294666-4ya",
-      "category": "calzone-breakfast",
+      "category": "",
       "name_en": "Chicken Avocado Calzone",
       "name_ar": "كالزوني تشكن افوكادو",
       "description_en": "",
