@@ -61,6 +61,52 @@ function sectionNames(cat) {
   });
 }
 
+/* Empty item.sections means the item is shown in every section of its category. */
+function itemShownSectionIds(item) {
+  const cat = menu.categories.find(c => c.id === item.category);
+  const catSecs = cat ? categorySections(cat) : [];
+  const explicit = Array.isArray(item.sections) ? item.sections.filter(Boolean) : [];
+  if (!explicit.length) return catSecs;
+  return catSecs.filter(id => explicit.includes(id));
+}
+
+function renderItemSectionChecks(containerId, categoryId, selectedIds) {
+  const box = $(containerId);
+  if (!box) return;
+  const cat = menu.categories.find(c => c.id === categoryId);
+  const secs = cat ? categorySections(cat) : [];
+  if (!secs.length) {
+    box.innerHTML = '<p class="input-hint">Put this category in a section first.</p>';
+    return;
+  }
+  const picked = selectedIds == null ? secs : selectedIds;
+  box.innerHTML = secs.map(id => {
+    const sec = menu.sections.find(s => s.id === id);
+    const name = sec ? sec.name_en : id;
+    return `<label class="sec-check"><input type="checkbox" value="${esc(id)}" ${picked.includes(id) ? 'checked' : ''}><span>${esc(name)}${sec && sec.visible === false ? ' (hidden)' : ''}</span></label>`;
+  }).join('');
+}
+
+function readItemSectionChecks(containerId) {
+  return [...document.querySelectorAll('#' + containerId + ' input[type="checkbox"]:checked')].map(el => el.value);
+}
+
+function sectionsToStore(categoryId, picked) {
+  const cat = menu.categories.find(c => c.id === categoryId);
+  const all = cat ? categorySections(cat) : [];
+  if (!all.length) return [];
+  return all.every(id => picked.includes(id)) ? [] : picked.slice();
+}
+
+function syncManualItemSections(force) {
+  const sel = $('m-category');
+  const box = $('m-item-sections');
+  if (!sel || !box) return;
+  if (!force && box.dataset.cat === sel.value && box.querySelector('input')) return;
+  box.dataset.cat = sel.value;
+  renderItemSectionChecks('m-item-sections', sel.value, null);
+}
+
 /* ── Toast ─────────────────────────────────────────────────── */
 function toast(msg, type = 'ok') {
   const el = $('toast');
@@ -188,21 +234,23 @@ function renderSecList() {
           <div class="cat-row-name">${sec.name_en} / <span dir="rtl">${sec.name_ar}</span>
             ${!vis ? '<span class="pill" style="background:rgba(255,255,255,.06);color:var(--muted);margin-left:6px">Hidden</span>' : ''}
           </div>
-          <div class="cat-row-meta">ID: <code>${sec.id}</code> &nbsp;•&nbsp; ${catCount} category${catCount !== 1 ? 'ies' : 'y'}</div>
+          <div class="cat-row-meta">ID: <code>${esc(sec.id)}</code> &nbsp;•&nbsp; ${catCount} categor${catCount === 1 ? 'y' : 'ies'} &nbsp;•&nbsp; <code>/?s=${esc(sec.id)}</code></div>
         </div>
         <div class="cat-row-order">
           <button class="order-btn" data-dir="up"   data-idx="${idx}">▲</button>
           <button class="order-btn" data-dir="down" data-idx="${idx}">▼</button>
         </div>
         <div style="display:flex;gap:6px">
-          <button class="btn btn-icon" data-edit-sec="${sec.id}">✏️</button>
-          <button class="btn btn-icon btn-danger btn-sm" data-del-sec="${sec.id}">🗑</button>
+          <button class="btn btn-outline btn-sm" data-qr-sec="${esc(sec.id)}">QR</button>
+          <button class="btn btn-icon" data-edit-sec="${esc(sec.id)}">✏️</button>
+          <button class="btn btn-icon btn-danger btn-sm" data-del-sec="${esc(sec.id)}">🗑</button>
         </div>
       </div>`;
   }).join('');
 
   el.querySelectorAll('[data-edit-sec]').forEach(b  => b.addEventListener('click', () => editSec(b.dataset.editSec)));
   el.querySelectorAll('[data-del-sec]').forEach(b   => b.addEventListener('click', () => delSec(b.dataset.delSec)));
+  el.querySelectorAll('[data-qr-sec]').forEach(b    => b.addEventListener('click', () => openSectionQr(b.dataset.qrSec)));
   el.querySelectorAll('.order-btn').forEach(b => b.addEventListener('click', () => moveSec(+b.dataset.idx, b.dataset.dir)));
 }
 
@@ -362,6 +410,7 @@ function saveCatForm() {
   clearCatForm();
   renderCatList();
   syncCatDropdowns();
+  syncManualItemSections(true);
   markUnsaved();
   toast('Category saved');
 }
@@ -420,16 +469,24 @@ function saveManualItem() {
   const ar = $('m-name-ar').value.trim();
   const price = parseFloat($('m-price').value);
   if (!en || !ar || isNaN(price)) { toast('Name EN, Name AR and Price required', 'err'); return; }
+  const category = $('m-category').value;
+  const picked = readItemSectionChecks('m-item-sections');
+  const cat = menu.categories.find(c => c.id === category);
+  if (cat && categorySections(cat).length && !picked.length) {
+    toast('Choose at least one section for this item', 'err');
+    return;
+  }
 
   const item = {
     id: 'item-' + Date.now(),
-    category: $('m-category').value,
+    category,
     name_en: en, name_ar: ar,
     description_en: $('m-desc-en').value.trim(),
     description_ar: $('m-desc-ar').value.trim(),
     price, image: $('m-image-url').value.trim(),
     video_url: $('m-video-url').value.trim(),
     visible: true, featured: $('m-featured').checked,
+    sections: sectionsToStore(category, picked),
   };
   menu.items.push(item);
   clearManualForm();
@@ -445,6 +502,8 @@ function clearManualForm() {
   });
   const p = $('m-img-prev'); if (p) p.innerHTML = '<span>Preview</span>';
   const f = $('m-featured'); if (f) f.checked = false;
+  const box = $('m-item-sections'); if (box) delete box.dataset.cat;
+  syncManualItemSections(true);
 }
 
 async function uploadManualImage() {
@@ -884,7 +943,8 @@ function renderVisTable() {
       </div></td>
       <td>${thumb}</td>
       <td><strong>${item.name_en}</strong><br><small dir="rtl" style="color:var(--muted)">${item.name_ar}</small></td>
-      <td><span class="pill pill-gold">${cat?cat.name_en:item.category||'—'}</span></td>
+      <td><span class="pill pill-gold">${esc(cat ? cat.name_en : (item.category || '—'))}</span>
+        <div style="color:var(--muted);font-size:.68rem;margin-top:4px">${esc(itemShownSectionIds(item).map(id => { const s = menu.sections.find(x => x.id === id); return s ? s.name_en : id; }).join(', ') || 'No section')}</div></td>
       <td><strong style="color:var(--gold)">${item.price} ${cur}</strong></td>
       <td><label class="toggle"><input type="checkbox" ${item.visible!==false?'checked':''} data-vis="${item.id}"><span class="toggle-track"></span></label></td>
       <td><label class="toggle"><input type="checkbox" ${item.featured?'checked':''} data-feat="${item.id}"><span class="toggle-track"></span></label></td>
@@ -986,6 +1046,8 @@ function openEditModal(id) {
   $('edit-featured').checked = !!item.featured;
   syncCatDropdowns();
   $('edit-cat-sel').value = item.category;
+  const explicit = Array.isArray(item.sections) ? item.sections.filter(Boolean) : [];
+  renderItemSectionChecks('edit-item-sections', item.category, explicit.length ? explicit : null);
   // Load image position picker
   const pos = item.image_position || '50% 50%';
   const parts = pos.replace(/%/g,'').trim().split(/\s+/).map(Number);
@@ -1001,11 +1063,19 @@ function saveEditModal() {
   const en = $('edit-name-en').value.trim();
   const ar = $('edit-name-ar').value.trim();
   if (!en||!ar) { toast('Name EN and AR required','err'); return; }
+  const category = $('edit-cat-sel').value;
+  const picked = readItemSectionChecks('edit-item-sections');
+  const catForItem = menu.categories.find(c => c.id === category);
+  if (catForItem && categorySections(catForItem).length && !picked.length) {
+    toast('Choose at least one section for this item', 'err');
+    return;
+  }
   item.name_en = en; item.name_ar = ar;
   item.description_en = $('edit-desc-en').value.trim();
   item.description_ar = $('edit-desc-ar').value.trim();
   item.price          = parseFloat($('edit-price').value)||item.price;
-  item.category       = $('edit-cat-sel').value;
+  item.category       = category;
+  item.sections       = sectionsToStore(category, picked);
   item.image          = $('edit-image').value.trim();
   item.video_url      = $('edit-video').value.trim();
   item.visible        = $('edit-visible').checked;
@@ -1320,6 +1390,74 @@ function syncCatDropdowns() {
     const all = (selId==='edit-cat-sel'||selId==='m-category') ? '' : '<option value="all">All categories</option>';
     sel.innerHTML = all + menu.categories.map(c=>`<option value="${c.id}">${c.name_en}</option>`).join('');
   });
+  syncManualItemSections(false);
+}
+
+/* ══════════════════════════════════════════════════════════════
+   SECTION LINK + QR
+══════════════════════════════════════════════════════════════ */
+let qrSecId = '';
+
+function sectionPublicUrl(secId) {
+  const typed = $('qr-base') && $('qr-base').value.trim();
+  const raw = typed || localStorage.getItem('aura-public-origin') || location.origin;
+  return raw.replace(/\/$/, '') + '/?s=' + encodeURIComponent(secId);
+}
+
+function drawSectionQr(url) {
+  const canvas = $('qr-canvas');
+  if (!canvas || typeof qrcode !== 'function') return;
+  const qr = qrcode(0, 'M');
+  qr.addData(url);
+  qr.make();
+  const count = qr.getModuleCount();
+  const size = 260;
+  const scale = Math.floor((size - 16) / count);
+  const offset = Math.floor((size - scale * count) / 2);
+  canvas.width = size;
+  canvas.height = size;
+  const ctx = canvas.getContext('2d');
+  ctx.fillStyle = '#ffffff';
+  ctx.fillRect(0, 0, size, size);
+  ctx.fillStyle = '#0D1B2A';
+  for (let row = 0; row < count; row++) {
+    for (let col = 0; col < count; col++) {
+      if (qr.isDark(row, col)) ctx.fillRect(offset + col * scale, offset + row * scale, scale, scale);
+    }
+  }
+}
+
+function openSectionQr(secId) {
+  qrSecId = secId;
+  const sec = menu.sections.find(s => s.id === secId);
+  const base = $('qr-base');
+  if (base && !base.value) {
+    const saved = localStorage.getItem('aura-public-origin') || '';
+    const local = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+    base.value = saved || (local ? '' : location.origin);
+  }
+  const url = sectionPublicUrl(secId);
+  $('qr-title').textContent = (sec ? sec.name_en : 'Section') + ' QR';
+  $('qr-url').value = url;
+  const hidden = sec && sec.visible === false;
+  $('qr-hint').textContent = hidden
+    ? 'This section is hidden on the home page. The link and the QR code still open it.'
+    : 'This link opens the section directly. Print the QR code or share the link.';
+  $('qr-modal').classList.add('open');
+  drawSectionQr(url);
+}
+
+function refreshSectionQr() {
+  if (!qrSecId) return;
+  const typed = $('qr-base').value.trim();
+  if (typed) localStorage.setItem('aura-public-origin', typed.replace(/\/$/, ''));
+  const url = sectionPublicUrl(qrSecId);
+  $('qr-url').value = url;
+  drawSectionQr(url);
+}
+
+function closeSectionQr() {
+  $('qr-modal').classList.remove('open');
 }
 
 /* ══════════════════════════════════════════════════════════════
@@ -1348,6 +1486,32 @@ document.addEventListener('DOMContentLoaded', () => {
   $('clear-manual-btn').addEventListener('click', clearManualForm);
   $('m-image-url').addEventListener('input', () => previewUrl('m-image-url','m-img-prev'));
   $('m-image-file').addEventListener('change', uploadManualImage);
+  $('m-category').addEventListener('change', () => syncManualItemSections(true));
+
+  $('edit-cat-sel').addEventListener('change', () => {
+    renderItemSectionChecks('edit-item-sections', $('edit-cat-sel').value, null);
+  });
+
+  $('qr-modal-close').addEventListener('click', closeSectionQr);
+  $('qr-modal').addEventListener('click', e => { if (e.target === $('qr-modal')) closeSectionQr(); });
+  $('qr-base').addEventListener('input', refreshSectionQr);
+  $('qr-copy').addEventListener('click', async () => {
+    const url = $('qr-url').value;
+    try {
+      await navigator.clipboard.writeText(url);
+      toast('Link copied');
+    } catch {
+      $('qr-url').select();
+      toast('Copy the link from the box', 'err');
+    }
+  });
+  $('qr-download').addEventListener('click', () => {
+    const canvas = $('qr-canvas');
+    const a = document.createElement('a');
+    a.href = canvas.toDataURL('image/png');
+    a.download = (qrSecId || 'section') + '-qr.png';
+    a.click();
+  });
 
   // Bulk import
   $('parse-btn').addEventListener('click', parseCSV);

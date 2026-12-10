@@ -34,6 +34,22 @@ function categoryInSection(cat, secId) {
   return ids.includes(secId);
 }
 
+/* An item with no section list is shown in every section its category belongs to.
+   A list means it is shown only in those sections. */
+function itemInSection(item, secId) {
+  if (!secId) return true;
+  const picked = Array.isArray(item.sections) ? item.sections.filter(Boolean) : [];
+  if (!picked.length) return true;
+  return picked.includes(secId);
+}
+
+function sectionIdForCategory(catId) {
+  const cat = (menu.categories || []).find(c => c.id === catId);
+  if (!cat) return null;
+  if (Array.isArray(cat.sections) && cat.sections.length) return cat.sections[0];
+  return cat.section || null;
+}
+
 /* ============================================================
    BOOT
    ============================================================ */
@@ -41,18 +57,29 @@ document.addEventListener('DOMContentLoaded', async () => {
   applyLang();
   await loadMenu();
   bindEvents();
-
-  // Handle browser history on load
-  const state = history.state;
-  if (state && state.view === 'items' && state.catId) {
-    currentSec = state.secId || null;
-    showItems(state.catId, true);
-  } else if (state && state.view === 'categories' && state.secId) {
-    showCategories(state.secId, true);
-  } else {
-    showSections(true);
-  }
+  routeFromLocation();
 });
+
+/* Open the section or category named in the URL, so a QR code can land
+   directly on Delivery:  /?s=delivery  */
+function routeFromLocation() {
+  if (!menu) return;
+  const q = new URLSearchParams(location.search);
+  const secId = q.get('s');
+  const catId = q.get('c');
+  if (catId) {
+    currentSec = secId || sectionIdForCategory(catId);
+    history.replaceState({ view: 'items', catId, secId: currentSec }, '', location.pathname + location.search);
+    showItems(catId, true);
+    return;
+  }
+  if (secId && (menu.sections || []).some(s => s.id === secId)) {
+    history.replaceState({ view: 'categories', secId }, '', location.pathname + location.search);
+    showCategories(secId, true);
+    return;
+  }
+  showSections(true);
+}
 
 /* ── Load menu.json ── */
 async function loadMenu() {
@@ -231,7 +258,7 @@ function renderCategories(secId) {
 
   grid.innerHTML = cats.map((cat, i) => {
     const name  = t(cat, 'name');
-    const count = (menu.items || []).filter(it => it.category === cat.id && it.visible !== false).length;
+    const count = (menu.items || []).filter(it => it.category === cat.id && it.visible !== false && itemInSection(it, secId)).length;
     const img   = cat.image
       ? `<img class="cat-card-bg" src="${imgSrc(cat.image)}" alt="${name}" loading="lazy">`
       : `<div class="cat-card-ph">🍽️</div>`;
@@ -266,7 +293,7 @@ function showItems(catId, skipPush) {
   searchQ = '';
   $('search-input').value = '';
   renderItems(catId);
-  if (!skipPush) history.pushState({ view: 'items', catId, secId: currentSec }, '', '/?c=' + catId);
+  if (!skipPush) history.pushState({ view: 'items', catId, secId: currentSec }, '', '/?s=' + encodeURIComponent(currentSec || '') + '&c=' + encodeURIComponent(catId));
 }
 
 function renderItems(catId) {
@@ -283,7 +310,7 @@ function renderItems(catId) {
       : '🍽️';
   }
 
-  const items = (menu.items || []).filter(it => it.category === catId && it.visible !== false);
+  const items = (menu.items || []).filter(it => it.category === catId && it.visible !== false && itemInSection(it, currentSec));
   renderItemCards(items);
 }
 
@@ -491,7 +518,7 @@ function bindEvents() {
   $('search-input').addEventListener('input', e => {
     searchQ = e.target.value;
     if (currentCat && menu) {
-      const items = menu.items.filter(it => it.category === currentCat && it.visible !== false);
+      const items = menu.items.filter(it => it.category === currentCat && it.visible !== false && itemInSection(it, currentSec));
       renderItemCards(items);
     }
   });

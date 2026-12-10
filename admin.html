@@ -182,9 +182,9 @@
     #push-status { font-size: .8rem; margin-top: 10px; min-height: 1.2em; }
 
     /* ── Edit modal ── */
-    #edit-modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.75);
+    #edit-modal, #qr-modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.75);
                   z-index: 500; align-items: center; justify-content: center; padding: 20px; }
-    #edit-modal.open { display: flex; }
+    #edit-modal.open, #qr-modal.open { display: flex; }
     .modal-sheet { background: var(--n800); border: 1px solid var(--border); border-radius: 16px;
                    width: 100%; max-width: 560px; max-height: 90vh; overflow-y: auto; padding: 28px; }
     .modal-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
@@ -434,6 +434,12 @@
             <label class="label">Category</label>
             <select id="m-category" class="fi"></select>
           </div>
+        </div>
+
+        <div class="form-group">
+          <label class="label">Show in sections</label>
+          <div id="m-item-sections" class="sec-checks"></div>
+          <p class="input-hint">Tick the sections that should list this item. Tick more than one to show it in each. Untick a section to hide it there.</p>
         </div>
 
         <div class="form-group">
@@ -820,6 +826,12 @@
     </div>
 
     <div class="form-group">
+      <label class="label">Show in sections</label>
+      <div id="edit-item-sections" class="sec-checks"></div>
+      <p class="input-hint">The same dish can be in one section, the other, or both. Existing dishes stay in every section of their category until you change this.</p>
+    </div>
+
+    <div class="form-group">
       <label class="label">Image</label>
       <label class="btn btn-outline btn-sm" style="cursor:pointer;margin-bottom:8px">
         📁 Upload Image
@@ -874,11 +886,34 @@
   </div>
 </div>
 
+<!-- Section link + QR -->
+<div id="qr-modal">
+  <div class="modal-sheet" style="max-width:420px;text-align:center">
+    <div class="modal-header">
+      <span class="modal-title" id="qr-title">Section link</span>
+      <button class="modal-close" id="qr-modal-close" type="button">✕</button>
+    </div>
+    <p class="section-hint" id="qr-hint">This link opens the section directly. A hidden section stays off the home page and still opens from the link or the QR code.</p>
+    <canvas id="qr-canvas" width="260" height="260" style="margin:0 auto 14px;background:#fff;border-radius:8px"></canvas>
+    <input id="qr-url" class="fi" type="text" readonly style="margin-bottom:12px;text-align:center">
+    <div class="form-group" style="text-align:left">
+      <label class="label">Live site address</label>
+      <input id="qr-base" class="fi" type="url" placeholder="https://your-domain.com">
+      <p class="input-hint">Used in the QR code. On the live admin page this is filled in for you.</p>
+    </div>
+    <div class="btn-row" style="justify-content:center">
+      <button id="qr-copy" class="btn btn-gold" type="button">Copy link</button>
+      <button id="qr-download" class="btn btn-outline" type="button">Download QR</button>
+    </div>
+  </div>
+</div>
+
 <!-- Toast -->
 <div id="toast"></div>
 
 <!-- SheetJS for Excel export/import -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="js/qrcode.js"></script>
 <script src="js/admin.js"></script>
 </body>
 </html>
