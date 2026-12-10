@@ -11,6 +11,56 @@ let parsedImport = [];
 const $ = id => document.getElementById(id);
 const $$ = s  => document.querySelectorAll(s);
 
+function esc(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+/* Categories can belong to more than one section.
+   `sections` is the full list. `section` stays as the first id so a menu
+   published before the guest site is updated still shows the category. */
+function categorySections(cat) {
+  const raw = Array.isArray(cat.sections) && cat.sections.length
+    ? cat.sections
+    : (cat.section ? [cat.section] : []);
+  const known = new Set((menu && menu.sections ? menu.sections : []).map(s => s.id));
+  const ids = [];
+  raw.forEach(id => {
+    if (!id || ids.includes(id)) return;
+    if (known.size && !known.has(id)) return;
+    ids.push(id);
+  });
+  return ids;
+}
+
+function setCategorySections(cat, ids) {
+  const unique = [];
+  ids.forEach(id => { if (id && !unique.includes(id)) unique.push(id); });
+  cat.sections = unique;
+  cat.section = unique[0] || '';
+}
+
+function selectedSectionIds() {
+  return [...document.querySelectorAll('#cat-sections input[type="checkbox"]:checked')].map(el => el.value);
+}
+
+function setSectionChecks(ids) {
+  const want = new Set(ids);
+  document.querySelectorAll('#cat-sections input[type="checkbox"]').forEach(el => {
+    el.checked = want.has(el.value);
+  });
+}
+
+function sectionNames(cat) {
+  return categorySections(cat).map(id => {
+    const sec = menu.sections.find(s => s.id === id);
+    return sec ? sec.name_en : id;
+  });
+}
+
 /* ── Toast ─────────────────────────────────────────────────── */
 function toast(msg, type = 'ok') {
   const el = $('toast');
@@ -30,6 +80,7 @@ function goStep(id) {
   $(id).classList.add('active');
   window.scrollTo({ top: 0, behavior: 'smooth' });
   if (id === 'step-sections')   renderSecList();
+  if (id === 'step-cats')       renderCatList();
   if (id === 'step-import')     syncCatDropdowns();
   if (id === 'step-photos')     renderPhotoGrid();
   if (id === 'step-visibility') { renderVisTable(); updateStats(); }
@@ -91,6 +142,7 @@ async function loadMenu() {
     if (!menu.categories)  menu.categories  = [];
     if (!menu.items)       menu.items       = [];
     menu.items.forEach(i => { if (i.visible === undefined) i.visible = true; });
+    menu.categories.forEach(c => setCategorySections(c, categorySections(c)));
     refreshAll();
   } catch { toast('Could not load menu.json', 'err'); }
 }
@@ -124,7 +176,7 @@ function renderSecList() {
   const emojis = { 'main-menu': '🍽️', 'delivery': '🛵', 'breakfast': '🌅' };
 
   el.innerHTML = menu.sections.map((sec, idx) => {
-    const catCount = menu.categories.filter(c => c.section === sec.id).length;
+    const catCount = menu.categories.filter(c => categorySections(c).includes(sec.id)).length;
     const imgEl = sec.image
       ? `<div class="cat-row-img"><img src="${sec.image}" onerror="this.style.display='none'" alt=""></div>`
       : `<div class="cat-row-img">${emojis[sec.id] || '📋'}</div>`;
@@ -208,10 +260,16 @@ function editSec(id) {
 }
 
 function delSec(id) {
-  const catCount = menu.categories.filter(c => c.section === id).length;
-  if (!confirm(`Delete this section? ${catCount} categor${catCount !== 1 ? 'ies' : 'y'} will be unassigned.`)) return;
+  const affected = menu.categories.filter(c => categorySections(c).includes(id));
+  const onlyHere = affected.filter(c => categorySections(c).length === 1).length;
+  const alsoElsewhere = affected.length - onlyHere;
+  if (!confirm(`Delete this section? ${onlyHere} categor${onlyHere === 1 ? 'y is' : 'ies are'} only in this section and will be unassigned. ${alsoElsewhere} also sit in other sections and will stay there.`)) return;
+  menu.categories.forEach(c => {
+    const ids = categorySections(c);
+    if (!ids.includes(id)) return;
+    setCategorySections(c, ids.filter(sid => sid !== id));
+  });
   menu.sections = menu.sections.filter(s => s.id !== id);
-  menu.categories.forEach(c => { if (c.section === id) c.section = ''; });
   renderSecList(); syncSecDropdowns(); syncCatDropdowns(); markUnsaved(); toast('Section deleted');
 }
 
@@ -253,7 +311,7 @@ function renderCatList() {
   }
   el.innerHTML = menu.categories.map((cat, idx) => {
     const count = menu.items.filter(i => i.category === cat.id).length;
-    const sec   = menu.sections.find(s => s.id === cat.section);
+    const names = sectionNames(cat);
     const imgEl = cat.image
       ? `<div class="cat-row-img"><img src="${cat.image}" onerror="this.style.display='none'" alt=""></div>`
       : `<div class="cat-row-img">${cat.icon || '🍽️'}</div>`;
@@ -261,8 +319,8 @@ function renderCatList() {
       <div class="cat-row">
         ${imgEl}
         <div class="cat-row-info">
-          <div class="cat-row-name">${cat.name_en} / <span dir="rtl">${cat.name_ar}</span></div>
-          <div class="cat-row-meta">ID: <code>${cat.id}</code> &nbsp;•&nbsp; ${count} item${count !== 1 ? 's' : ''} &nbsp;•&nbsp; Section: <code>${sec ? sec.name_en : (cat.section || 'none')}</code></div>
+          <div class="cat-row-name">${esc(cat.name_en)} / <span dir="rtl">${esc(cat.name_ar)}</span></div>
+          <div class="cat-row-meta">ID: <code>${esc(cat.id)}</code> &nbsp;•&nbsp; ${count} item${count !== 1 ? 's' : ''} &nbsp;•&nbsp; Sections: <code>${names.length ? esc(names.join(', ')) : 'none'}</code></div>
         </div>
         <div class="cat-row-order">
           <button class="order-btn" data-dir="up"   data-idx="${idx}">▲</button>
@@ -285,16 +343,20 @@ function saveCatForm() {
   const en   = $('cat-name-en').value.trim();
   const ar   = $('cat-name-ar').value.trim();
   const img  = $('cat-image-url').value.trim();
-  const sec  = $('cat-section').value;
+  const secs = selectedSectionIds();
   if (!en || !ar) { toast('Name EN and AR required', 'err'); return; }
+  if (!menu.sections.length) { toast('Add a section first', 'err'); return; }
+  if (!secs.length) { toast('Choose at least one section', 'err'); return; }
 
   const ex = menu.categories.find(c => c.id === id);
   if (ex) {
     ex.name_en = en; ex.name_ar = ar;
     if (img) ex.image = img;
-    ex.section = sec;
+    setCategorySections(ex, secs);
   } else {
-    menu.categories.push({ id, name_en: en, name_ar: ar, image: img, section: sec, visible: true });
+    const cat = { id, name_en: en, name_ar: ar, image: img, visible: true };
+    setCategorySections(cat, secs);
+    menu.categories.push(cat);
   }
 
   clearCatForm();
@@ -311,8 +373,8 @@ function editCat(id) {
   $('cat-name-en').value    = cat.name_en;
   $('cat-name-ar').value    = cat.name_ar;
   $('cat-image-url').value  = cat.image || '';
-  syncSecDropdowns();   // ensure options are populated
-  $('cat-section').value    = cat.section || '';
+  syncSecDropdowns();
+  setSectionChecks(categorySections(cat));
   previewUrl('cat-image-url', 'cat-img-prev');
   $('cat-form-title').textContent = 'Edit Category';
   $('cat-name-en').scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -336,7 +398,7 @@ function moveCat(idx, dir) {
 function clearCatForm() {
   ['edit-cat-id','cat-name-en','cat-name-ar','cat-image-url'].forEach(id => { const el=$(id); if(el) el.value=''; });
   const p = $('cat-img-prev'); if(p) p.innerHTML='<span>Preview</span>';
-  const s = $('cat-section'); if(s) s.value='';
+  setSectionChecks([]);
   $('cat-form-title').textContent = 'Add New Category';
 }
 
@@ -459,7 +521,7 @@ function showImportPreview() {
 
   $('import-preview').innerHTML = parsedImport.map(r => {
     const cat = menu.categories.find(c => c.id === r.category);
-    const sec = cat ? (menu.sections.find(s => s.id === cat.section) || {}).name_en || '' : '';
+    const sec = cat ? sectionNames(cat).join(', ') : '';
     return `
       <div class="import-row">
         <span style="color:var(--muted);min-width:24px;font-size:.7rem">#${r.line}</span>
@@ -1110,8 +1172,8 @@ function exportMenuExcel(itemsOnly) {
 
   if (!itemsOnly) {
     // ─ Categories sheet ─
-    const catHeaders = ['ID','Name EN','Name AR','Section ID','Image URL','Visible'];
-    const catRows = menu.categories.map(c => [c.id, c.name_en, c.name_ar, c.section||'', c.image||'', c.visible!==false?'Yes':'No']);
+    const catHeaders = ['ID','Name EN','Name AR','Section IDs','Image URL','Visible'];
+    const catRows = menu.categories.map(c => [c.id, c.name_en, c.name_ar, categorySections(c).join(', '), c.image||'', c.visible!==false?'Yes':'No']);
     const wsCats = XLSX.utils.aoa_to_sheet([catHeaders, ...catRows]);
     wsCats['!cols'] = wscols([18,20,20,16,30,8]);
     XLSX.utils.book_append_sheet(wb, wsCats, 'Categories');
@@ -1145,10 +1207,7 @@ function downloadImportTemplate() {
 
   // ─ Reference sheet: valid category IDs ─
   const refHeaders = ['Category ID (use this exactly)','Category Name EN','Section'];
-  const refRows = menu.categories.map(c => {
-    const sec = menu.sections.find(s => s.id === c.section);
-    return [c.id, c.name_en, sec ? sec.name_en : ''];
-  });
+  const refRows = menu.categories.map(c => [c.id, c.name_en, sectionNames(c).join(', ')]);
   const wsRef = XLSX.utils.aoa_to_sheet([refHeaders, ...refRows]);
   wsRef['!cols'] = wscols([28,22,18]);
   XLSX.utils.book_append_sheet(wb, wsRef, 'Valid Category IDs ← READ THIS');
@@ -1233,13 +1292,21 @@ function previewUrl(inputId, previewId) {
     : '<span>Preview</span>';
 }
 
-/* ── Populate section selector in category form ── */
+/* ── Section checkboxes on the category form ── */
 function syncSecDropdowns() {
   if (!menu) return;
-  const sel = $('cat-section');
-  if (!sel) return;
-  sel.innerHTML = '<option value="">— Select a section —</option>' +
-    menu.sections.map(s => `<option value="${s.id}">${s.name_en}</option>`).join('');
+  const box = $('cat-sections');
+  if (!box) return;
+  const selected = new Set(selectedSectionIds());
+  if (!menu.sections.length) {
+    box.innerHTML = '<p class="input-hint">Add a section in step 1 first.</p>';
+    return;
+  }
+  box.innerHTML = menu.sections.map(s => `
+    <label class="sec-check">
+      <input type="checkbox" value="${esc(s.id)}" ${selected.has(s.id) ? 'checked' : ''}>
+      <span>${esc(s.name_en)}${s.visible === false ? ' (hidden)' : ''}</span>
+    </label>`).join('');
 }
 
 /* ── Populate category dropdowns throughout admin ── */

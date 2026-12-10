@@ -24,6 +24,16 @@ function imgSrc(url) {
   return url || '';
 }
 
+/* A category may belong to several sections.
+   `sections` is the list. `section` is the original single value, still read
+   so menus saved before this change keep working. */
+function categoryInSection(cat, secId) {
+  const ids = Array.isArray(cat.sections) && cat.sections.length
+    ? cat.sections
+    : (cat.section ? [cat.section] : []);
+  return ids.includes(secId);
+}
+
 /* ============================================================
    BOOT
    ============================================================ */
@@ -212,7 +222,7 @@ function renderCategories(secId) {
   }
 
   const grid = $('cat-grid');
-  const cats = (menu.categories || []).filter(c => c.section === secId && c.visible !== false);
+  const cats = (menu.categories || []).filter(c => categoryInSection(c, secId) && c.visible !== false);
 
   if (!cats.length) {
     grid.innerHTML = '<div class="empty"><div class="empty-icon">📂</div><p>No categories yet.</p></div>';
