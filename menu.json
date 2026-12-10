@@ -71,7 +71,7 @@
       "name_en": "Appetizers",
       "name_ar": "مقبلات",
       "image": "/images/dsc05849.jpg",
-      "section": "delivery",
+      "section": "main-menu",
       "visible": true
     },
     {
@@ -79,7 +79,7 @@
       "name_en": "BBQ",
       "name_ar": "المشويات",
       "image": "/images/ami01454.jpg",
-      "section": "delivery",
+      "section": "main-menu",
       "visible": true
     },
     {
@@ -87,7 +87,7 @@
       "name_en": "MAIN DISHES",
       "name_ar": "الوجبات الرئيسية",
       "image": "/images/ami01418.jpg",
-      "section": "delivery",
+      "section": "main-menu",
       "visible": true
     },
     {
@@ -103,7 +103,7 @@
       "name_en": "PIZZA",
       "name_ar": "بيتزا",
       "image": "/images/whatsapp-image-2026-06-15-at-2.48.03-am.jpeg",
-      "section": "delivery",
+      "section": "main-menu",
       "visible": true
     },
     {
@@ -207,7 +207,7 @@
       "name_en": "MANAKISH",
       "name_ar": "مناقيش",
       "image": "/images/whatsapp-image-2026-06-17-at-7.11.50-pm.jpeg",
-      "section": "delivery",
+      "section": "breakfast",
       "visible": true
     },
     {
