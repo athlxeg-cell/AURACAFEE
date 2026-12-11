@@ -46,7 +46,7 @@
       "description_en": "Order from home — same great taste, delivered to you",
       "description_ar": "اطلب من المنزل — نفس الطعم الرائع يوصلك",
       "image": "",
-      "visible": false
+      "visible": true
     }
   ],
   "categories": [
@@ -56,7 +56,10 @@
       "name_ar": "شوربة",
       "image": "/images/ami01262.jpg",
       "section": "main-menu",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "main-menu"
+      ]
     },
     {
       "id": "salad",
@@ -64,7 +67,11 @@
       "name_ar": "سلطات",
       "image": "/images/dsc05883.jpg",
       "section": "main-menu",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "main-menu",
+        "delivery"
+      ]
     },
     {
       "id": "appetizers",
@@ -72,7 +79,11 @@
       "name_ar": "مقبلات",
       "image": "/images/dsc05849.jpg",
       "section": "main-menu",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "main-menu",
+        "delivery"
+      ]
     },
     {
       "id": "bbq",
@@ -80,7 +91,11 @@
       "name_ar": "المشويات",
       "image": "/images/ami01454.jpg",
       "section": "main-menu",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "main-menu",
+        "delivery"
+      ]
     },
     {
       "id": "main-dishes",
@@ -88,7 +103,11 @@
       "name_ar": "الوجبات الرئيسية",
       "image": "/images/ami01418.jpg",
       "section": "main-menu",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "main-menu",
+        "delivery"
+      ]
     },
     {
       "id": "pasta",
@@ -96,7 +115,10 @@
       "name_ar": "باستا",
       "image": "/images/dsc05868.jpg",
       "section": "main-menu",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "main-menu"
+      ]
     },
     {
       "id": "pizza",
@@ -104,7 +126,11 @@
       "name_ar": "بيتزا",
       "image": "/images/whatsapp-image-2026-06-15-at-2.48.03-am.jpeg",
       "section": "main-menu",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "main-menu",
+        "delivery"
+      ]
     },
     {
       "id": "mnakish",
@@ -112,7 +138,11 @@
       "name_ar": "مناقيش",
       "image": "/images/whatsapp-image-2026-06-17-at-7.11.50-pm.jpeg",
       "section": "main-menu",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "main-menu",
+        "delivery"
+      ]
     },
     {
       "id": "hot-drinks",
@@ -120,7 +150,10 @@
       "name_en": "Hot Drinks",
       "name_ar": "مشروبات ساخنة",
       "image": "/images/ami01300.jpg",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "main-menu"
+      ]
     },
     {
       "id": "soft-drinks",
@@ -128,7 +161,11 @@
       "name_ar": "سوفت درينك",
       "image": "/images/dsc05103.jpg",
       "section": "main-menu",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "main-menu",
+        "delivery"
+      ]
     },
     {
       "id": "cold-drinks",
@@ -136,7 +173,11 @@
       "name_en": "ICED COFFEE",
       "name_ar": "ايس كوفي",
       "image": "/images/ami01325.jpg",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "main-menu",
+        "delivery"
+      ]
     },
     {
       "id": "juices",
@@ -144,7 +185,11 @@
       "name_ar": "عصائر",
       "image": "/images/ami01365.jpg",
       "section": "main-menu",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "main-menu",
+        "delivery"
+      ]
     },
     {
       "id": "smoothies",
@@ -152,7 +197,10 @@
       "name_en": "Smoothies",
       "name_ar": "سموذي",
       "image": "/images/ami01356.jpg",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "main-menu"
+      ]
     },
     {
       "id": "mojito",
@@ -160,7 +208,10 @@
       "name_ar": "موخيتو",
       "image": "/images/ami01385.jpg",
       "section": "main-menu",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "main-menu"
+      ]
     },
     {
       "id": "frappe",
@@ -168,7 +219,11 @@
       "name_ar": "فرابيه",
       "image": "/images/ami01332.jpg",
       "section": "main-menu",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "main-menu",
+        "delivery"
+      ]
     },
     {
       "id": "milkshake",
@@ -176,7 +231,11 @@
       "name_ar": "ميلك شيك",
       "image": "/images/ami01351.jpg",
       "section": "main-menu",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "main-menu",
+        "delivery"
+      ]
     },
     {
       "id": "desserts",
@@ -184,7 +243,10 @@
       "name_en": "Desserts",
       "name_ar": "حلويات",
       "image": "/images/ami01312.jpg",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "main-menu"
+      ]
     },
     {
       "id": "breakfast-dishes",
@@ -192,7 +254,10 @@
       "name_ar": "اطباق الفطار",
       "image": "/images/whatsapp-image-2026-06-15-at-2.49.41-am.jpeg",
       "section": "breakfast",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "breakfast"
+      ]
     },
     {
       "id": "special-breakfast",
@@ -200,7 +265,10 @@
       "name_ar": "اطباق الفطار المميزة",
       "image": "/images/whatsapp-image-2026-06-18-at-4.06.30-pm-1.jpeg",
       "section": "breakfast",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "breakfast"
+      ]
     },
     {
       "id": "manakish",
@@ -208,7 +276,10 @@
       "name_ar": "مناقيش",
       "image": "/images/whatsapp-image-2026-06-17-at-7.11.50-pm.jpeg",
       "section": "breakfast",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "breakfast"
+      ]
     },
     {
       "id": "shisha",
@@ -216,7 +287,10 @@
       "name_ar": "شيشة",
       "image": "",
       "section": "main-menu",
-      "visible": true
+      "visible": true,
+      "sections": [
+        "main-menu"
+      ]
     }
   ],
   "items": [
@@ -637,15 +711,16 @@
       "category": "main-dishes",
       "name_en": "Chicken Ranch",
       "name_ar": "تشكن رانش",
-      "description_en": "",
-      "description_ar": "",
+      "description_en": "Crispy Chicken Breast Strips with Smoked Turkey Slices and Ranch Sauce, served with French Fries, Garlic Sauce, and Coleslaw.",
+      "description_ar": "قطع صدور دجاج مقرمشة مع شرائح التركي المدخن وصوص الرانش، تُقدَّم مع الفرايز والتومية والكول سلو وصوص رانش.",
       "price": 495,
       "image": "/images/ami01436.jpg",
       "video_url": "",
       "visible": true,
       "featured": false,
       "image_position": "50% 72%",
-      "image_zoom": "1.00"
+      "image_zoom": "1.00",
+      "sections": []
     },
     {
       "id": "item-1781312173067-drb",
@@ -1115,8 +1190,8 @@
     {
       "id": "item-1781312173067-eq0",
       "category": "mnakish",
-      "name_en": "Muhammara & Kashkaval Cheese Manakish",
-      "name_ar": "محمرة بالقشقوان",
+      "name_en": "Muhammara & Mozzarella Cheese Manakish",
+      "name_ar": "محمرة بالموزاريلا",
       "description_en": "",
       "description_ar": "",
       "price": 220,
@@ -1125,7 +1200,8 @@
       "visible": true,
       "featured": false,
       "image_position": "50% 50%",
-      "image_zoom": "1.18"
+      "image_zoom": "1.20",
+      "sections": []
     },
     {
       "id": "item-1781312173067-g0h",
@@ -1152,7 +1228,7 @@
       "price": 270.5,
       "image": "/images/dsc09879.jpg",
       "video_url": "",
-      "visible": true,
+      "visible": false,
       "featured": false,
       "image_position": "50% 45%",
       "image_zoom": "1.27"
@@ -2984,60 +3060,64 @@
       "category": "special-breakfast",
       "name_en": "English Breakfast",
       "name_ar": "انجلش بريك فاست",
-      "description_en": "Hot Dog, Beef Bacon & Omelette served with Potato Wedges, Caesar Salad, Grilled Corn, and Mushrooms.",
-      "description_ar": "هوت دوغ، بيف بيكون وأومليت، يقدم مع بطاطس ويدجز، سلطة سيزر، ذرة مشوية وماشروم.",
+      "description_en": "Hot Dog, Beef Bacon & Omelette served with a choice of Potato Wedges or French Fries, Caesar Salad, Grilled Corn, and Mushrooms.",
+      "description_ar": "هوت دوغ، بيف بيكون وأومليت، يقدم مع اختيار بين بطاطس ويدجز أو فرايز، سلطة سيزر، ذرة مشوية وماشروم.",
       "price": 285,
       "image": "/images/whatsapp-image-2026-06-15-at-2.49.41-am-4.jpeg",
       "video_url": "",
       "visible": true,
       "featured": false,
       "image_position": "50% 68%",
-      "image_zoom": "1.00"
+      "image_zoom": "1.00",
+      "sections": []
     },
     {
       "id": "item-1781316294666-ao2",
       "category": "special-breakfast",
       "name_en": "Aura Breakfast",
       "name_ar": "اورا بريك فاست",
-      "description_en": "Red & Yellow Cheddar Slices, Smoked Pepperoni & Fried Eggs, served with Caesar Salad, Potato Wedges, Grilled Corn, and Mushrooms.",
-      "description_ar": "شرائح شيدر أحمر وأصفر، ببروني مدخن وبيض عيون، يقدم مع سلطة سيزر، بطاطس ويدجز، ذرة مشوية وماشروم.",
+      "description_en": "Red & Yellow Cheddar Slices, Smoked Pepperoni & Fried Eggs, served with Caesar Salad, a choice of Potato Wedges or French Fries, Grilled Corn, and Mushrooms.",
+      "description_ar": "شرائح شيدر أحمر وأصفر، ببروني مدخن وبيض عيون، يقدم مع سلطة سيزر، واختيار بين بطاطس ويدجز أو فرايز، ذرة مشوية وماشروم.",
       "price": 295,
       "image": "/images/whatsapp-image-2026-06-15-at-2.49.41-am-3.jpeg",
       "video_url": "",
       "visible": true,
       "featured": false,
       "image_position": "50% 63%",
-      "image_zoom": "1.00"
+      "image_zoom": "1.00",
+      "sections": []
     },
     {
       "id": "item-1781316294666-92w",
       "category": "special-breakfast",
       "name_en": "Omelette Roll",
       "name_ar": "اومليت رول",
-      "description_en": "Omelette Roll Stuffed with Smoked Turkey and Topped with Cheddar Slices, served with Potato Wedges, Caesar Salad, Grilled Corn, and Mushrooms.",
-      "description_ar": "رول أومليت محشي بالتركي المدخن ومغطى بشرائح الشيدر، يقدم مع بطاطس ويدجز، سلطة سيزر، ذرة مشوية وماشروم.",
+      "description_en": "Omelette Roll Stuffed with Smoked Turkey and Topped with Cheddar Slices, served with a choice of Potato Wedges or French Fries, Caesar Salad, Grilled Corn, and Mushrooms.",
+      "description_ar": "رول أومليت محشي بالتركي المدخن ومغطى بشرائح الشيدر، يقدم مع اختيار بين بطاطس ويدجز أو فرايز، سلطة سيزر، ذرة مشوية وماشروم.",
       "price": 285,
       "image": "/images/whatsapp-image-2026-06-15-at-2.49.41-am-2.jpeg",
       "video_url": "",
       "visible": true,
       "featured": true,
       "image_position": "59% 86%",
-      "image_zoom": "1.00"
+      "image_zoom": "1.00",
+      "sections": []
     },
     {
       "id": "item-1781316294666-tgl",
       "category": "special-breakfast",
       "name_en": "Morning Breakfast",
       "name_ar": "مورنينج بريك فاست",
-      "description_en": "BBQ Hot Dog with Bell Peppers and Onions, served with Mashed Potatoes, Caesar Salad, Grilled Corn, and Mushrooms.",
-      "description_ar": "هوت دوغ بصوص الباربكيو مع الفلفل الألوان والبصل، يقدم مع بطاطس بيوريه، سلطة سيزر، ذرة مشوية وماشروم.",
+      "description_en": "BBQ Hot Dog with Bell Peppers and Onions, served with your choice of Wedges or French Fries, Caesar Salad, Grilled Corn, and Mushrooms.",
+      "description_ar": "هوت دوغ بصوص الباربكيو مع الفلفل الألوان والبصل، يُقدَّم مع اختيارك من بطاطس ويدجز أو الفرايز، سلطة سيزر، ذرة مشوية وماشروم.",
       "price": 295,
       "image": "/images/whatsapp-image-2026-06-15-at-2.49.41-am-1.jpeg",
       "video_url": "",
       "visible": true,
       "featured": false,
       "image_position": "50% 86%",
-      "image_zoom": "1.00"
+      "image_zoom": "1.00",
+      "sections": []
     },
     {
       "id": "item-1781316294666-vgz",
@@ -4302,6 +4382,36 @@
       "featured": false,
       "image_position": "43% 100%",
       "image_zoom": "1.00"
+    },
+    {
+      "id": "item-1796947877346",
+      "category": "soup",
+      "name_en": "Lentil Soup",
+      "name_ar": "شوربة عدس",
+      "description_en": "",
+      "description_ar": "",
+      "price": 115,
+      "image": "",
+      "video_url": "",
+      "visible": true,
+      "featured": false,
+      "sections": []
+    },
+    {
+      "id": "item-1796948075499",
+      "category": "main-dishes",
+      "name_en": "Shish & Mozzarella Casserole",
+      "name_ar": "طاجن شيش بالموزاريلا",
+      "description_en": "Marinated Shish baked with French fries, mushrooms, and sweet corn, topped with melted mozzarella cheese.\nإعلان\nخيارات الإعلان\nتعرف على المزيد",
+      "description_ar": "طاجن شيش متبل بعناية مع الفرايز والمشروم والذرة، مغطى بجبنة الموزاريلا الذائبة.",
+      "price": 550,
+      "image": "",
+      "video_url": "",
+      "visible": true,
+      "featured": false,
+      "sections": [
+        "main-menu"
+      ]
     }
   ]
 }
