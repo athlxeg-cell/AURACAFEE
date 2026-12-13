@@ -4412,6 +4412,212 @@
       "sections": [
         "main-menu"
       ]
+    },
+    {
+      "id": "item-1797120125627",
+      "category": "bbq",
+      "name_en": "⅓ Kg Kofta",
+      "name_ar": "كفتة تلت كيلو",
+      "description_en": "",
+      "description_ar": "",
+      "price": 540,
+      "image": "",
+      "video_url": "",
+      "visible": true,
+      "featured": false,
+      "sections": [
+        "delivery"
+      ]
+    },
+    {
+      "id": "item-1797120150041",
+      "category": "bbq",
+      "name_en": "½ Kg Kofta",
+      "name_ar": "كفتة نص كيلو",
+      "description_en": "",
+      "description_ar": "",
+      "price": 715,
+      "image": "",
+      "video_url": "",
+      "visible": true,
+      "featured": false,
+      "sections": [
+        "delivery"
+      ]
+    },
+    {
+      "id": "item-1797120171097",
+      "category": "bbq",
+      "name_en": "1 Kg Kofta",
+      "name_ar": "كفتة كيلو",
+      "description_en": "",
+      "description_ar": "",
+      "price": 1375,
+      "image": "",
+      "video_url": "",
+      "visible": true,
+      "featured": false,
+      "sections": [
+        "delivery"
+      ]
+    },
+    {
+      "id": "item-1797120204564",
+      "category": "bbq",
+      "name_en": "⅓ Kg Lamb Chops",
+      "name_ar": "ريش تلت كيلو",
+      "description_en": "",
+      "description_ar": "",
+      "price": 615,
+      "image": "",
+      "video_url": "",
+      "visible": true,
+      "featured": false,
+      "sections": [
+        "delivery"
+      ]
+    },
+    {
+      "id": "item-1797120225429",
+      "category": "bbq",
+      "name_en": "½ Kg Lamb Chops",
+      "name_ar": "ريش نص كيلو",
+      "description_en": "",
+      "description_ar": "",
+      "price": 925,
+      "image": "",
+      "video_url": "",
+      "visible": true,
+      "featured": false,
+      "sections": [
+        "delivery"
+      ]
+    },
+    {
+      "id": "item-1797120247776",
+      "category": "bbq",
+      "name_en": "1 Kg Lamb Chops",
+      "name_ar": "ريش كيلو",
+      "description_en": "",
+      "description_ar": "",
+      "price": 1850,
+      "image": "",
+      "video_url": "",
+      "visible": true,
+      "featured": false,
+      "sections": [
+        "delivery"
+      ]
+    },
+    {
+      "id": "item-1797120280206",
+      "category": "bbq",
+      "name_en": "⅓ Kg Kebab",
+      "name_ar": "كباب تلت كيلو",
+      "description_en": "",
+      "description_ar": "",
+      "price": 659,
+      "image": "",
+      "video_url": "",
+      "visible": true,
+      "featured": false,
+      "sections": [
+        "delivery"
+      ]
+    },
+    {
+      "id": "item-1797120310746",
+      "category": "bbq",
+      "name_en": "½ Kg Kebab",
+      "name_ar": "كباب نص كيلو",
+      "description_en": "",
+      "description_ar": "",
+      "price": 820,
+      "image": "",
+      "video_url": "",
+      "visible": true,
+      "featured": false,
+      "sections": [
+        "delivery"
+      ]
+    },
+    {
+      "id": "item-1797120360682",
+      "category": "bbq",
+      "name_en": "1 Kg Kebab",
+      "name_ar": "كباب كيلو",
+      "description_en": "",
+      "description_ar": "",
+      "price": 1750,
+      "image": "",
+      "video_url": "",
+      "visible": true,
+      "featured": false,
+      "sections": [
+        "delivery"
+      ]
+    },
+    {
+      "id": "item-1797120383884",
+      "category": "bbq",
+      "name_en": "⅓ Kg Tarb",
+      "name_ar": "طرب تلت كيلو",
+      "description_en": "",
+      "description_ar": "",
+      "price": 580,
+      "image": "",
+      "video_url": "",
+      "visible": true,
+      "featured": false,
+      "sections": [
+        "delivery"
+      ]
+    },
+    {
+      "id": "item-1797120408372",
+      "category": "bbq",
+      "name_en": "½ Kg Tarb",
+      "name_ar": "طرب نص كيلو",
+      "description_en": "",
+      "description_ar": "",
+      "price": 815,
+      "image": "",
+      "video_url": "",
+      "visible": true,
+      "featured": false,
+      "sections": [
+        "delivery"
+      ]
+    },
+    {
+      "id": "item-1797120429172",
+      "category": "bbq",
+      "name_en": "1 Kg Tarb",
+      "name_ar": "طرب كيلو",
+      "description_en": "",
+      "description_ar": "",
+      "price": 1590,
+      "image": "",
+      "video_url": "",
+      "visible": true,
+      "featured": false,
+      "sections": [
+        "delivery"
+      ]
+    },
+    {
+      "id": "item-1797120845014",
+      "category": "salad",
+      "name_en": "Small Oriental Salad",
+      "name_ar": "سلطة شرقي صغيرة",
+      "description_en": "",
+      "description_ar": "",
+      "price": 65,
+      "image": "",
+      "video_url": "",
+      "visible": true,
+      "featured": false,
+      "sections": []
     }
   ]
 }
