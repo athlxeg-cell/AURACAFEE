@@ -2683,7 +2683,7 @@
       "price": 195,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": true,
       "image_position": "50% 50%",
       "image_zoom": "1.00"
@@ -2713,7 +2713,7 @@
       "price": 195,
       "image": "/images/dsc05636.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 74%",
       "image_zoom": "1.00"
@@ -2728,7 +2728,7 @@
       "price": 215,
       "image": "/images/dsc05396.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 66%",
       "image_zoom": "1.00"
@@ -2743,7 +2743,7 @@
       "price": 175,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false
     },
     {
@@ -2756,7 +2756,7 @@
       "price": 215,
       "image": "/images/dsc05592.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 74%",
       "image_zoom": "1.00"
@@ -2771,7 +2771,7 @@
       "price": 195,
       "image": "/images/dsc05776.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 68%",
       "image_zoom": "1.00"
@@ -3515,7 +3515,7 @@
       "price": 195,
       "image": "/images/dsc05792.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 71%",
       "image_zoom": "1.00"
@@ -3882,7 +3882,7 @@
       "price": 195,
       "image": "/images/dsc05794.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 67%",
       "image_zoom": "1.00"
@@ -3897,7 +3897,7 @@
       "price": 195,
       "image": "/images/dsc05795.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 70%",
       "image_zoom": "1.00"
