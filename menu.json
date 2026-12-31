@@ -826,7 +826,7 @@
       "price": 315,
       "image": "/images/dsc05868.jpg",
       "video_url": "",
-      "visible": true,
+      "visible": false,
       "featured": true,
       "image_position": "50% 81%",
       "image_zoom": "1.00"
@@ -841,7 +841,7 @@
       "price": 335,
       "image": "/images/dsc05866.jpg",
       "video_url": "",
-      "visible": true,
+      "visible": false,
       "featured": false,
       "image_position": "50% 77%",
       "image_zoom": "1.00"
@@ -856,7 +856,7 @@
       "price": 335,
       "image": "/images/dsc05862.jpg",
       "video_url": "",
-      "visible": true,
+      "visible": false,
       "featured": false,
       "image_position": "50% 77%",
       "image_zoom": "1.00"
@@ -871,7 +871,7 @@
       "price": 345,
       "image": "/images/dsc05870.jpg",
       "video_url": "",
-      "visible": true,
+      "visible": false,
       "featured": false,
       "image_position": "50% 76%",
       "image_zoom": "1.00"
@@ -886,7 +886,7 @@
       "price": 395,
       "image": "/images/dsc05872.jpg",
       "video_url": "",
-      "visible": true,
+      "visible": false,
       "featured": true,
       "image_position": "50% 78%",
       "image_zoom": "1.00"
