@@ -334,7 +334,7 @@
       "price": 165,
       "image": "/images/dsc05875.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 75%",
       "image_zoom": "1.00"
@@ -349,7 +349,7 @@
       "price": 165,
       "image": "/images/dsc05883.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": true,
       "image_position": "50% 73%",
       "image_zoom": "1.00"
@@ -364,7 +364,7 @@
       "price": 175,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.00"
@@ -452,7 +452,7 @@
       "price": 69,
       "image": "/images/ami01250.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.00"
@@ -583,7 +583,7 @@
       "price": 79,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": true
     },
     {
@@ -626,7 +626,7 @@
       "price": 695,
       "image": "/images/ami01454.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.00"
@@ -641,7 +641,7 @@
       "price": 665,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.00"
@@ -704,7 +704,7 @@
       "price": 545,
       "image": "/images/ami01443.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 70%",
       "image_zoom": "1.00"
@@ -719,7 +719,7 @@
       "price": 495,
       "image": "/images/ami01436.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 72%",
       "image_zoom": "1.00",
@@ -735,7 +735,7 @@
       "price": 559,
       "image": "/images/ami01444.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 74%",
       "image_zoom": "1.00"
@@ -750,7 +750,7 @@
       "price": 559,
       "image": "/images/ami01424.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 71%",
       "image_zoom": "1.00"
@@ -765,7 +765,7 @@
       "price": 559,
       "image": "/images/dsc05858.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 80%",
       "image_zoom": "1.00"
@@ -811,7 +811,7 @@
       "price": 689,
       "image": "/images/ami01428.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 75%",
       "image_zoom": "1.00"
@@ -826,7 +826,7 @@
       "price": 315,
       "image": "/images/dsc05868.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": true,
       "image_position": "50% 81%",
       "image_zoom": "1.00"
@@ -841,7 +841,7 @@
       "price": 335,
       "image": "/images/dsc05866.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 77%",
       "image_zoom": "1.00"
@@ -856,7 +856,7 @@
       "price": 335,
       "image": "/images/dsc05862.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 77%",
       "image_zoom": "1.00"
@@ -871,7 +871,7 @@
       "price": 345,
       "image": "/images/dsc05870.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 76%",
       "image_zoom": "1.00"
@@ -886,7 +886,7 @@
       "price": 395,
       "image": "/images/dsc05872.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": true,
       "image_position": "50% 78%",
       "image_zoom": "1.00"
@@ -916,7 +916,7 @@
       "price": 395,
       "image": "/images/dsc09872.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.18"
@@ -931,7 +931,7 @@
       "price": 395,
       "image": "/images/dsc09863.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "45% 55%",
       "image_zoom": "1.23"
@@ -946,7 +946,7 @@
       "price": 399,
       "image": "/images/dsc09878.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.18"
@@ -976,7 +976,7 @@
       "price": 435,
       "image": "/images/dsc09856.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": true,
       "image_position": "50% 50%",
       "image_zoom": "1.27"
@@ -1337,7 +1337,7 @@
       "price": 109,
       "image": "/images/ami01315.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.00"
@@ -1352,7 +1352,7 @@
       "price": 129,
       "image": "/images/ami01314.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.00"
@@ -1367,7 +1367,7 @@
       "price": 109,
       "image": "/images/ami01292.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.00"
@@ -1397,7 +1397,7 @@
       "price": 149,
       "image": "/images/ami01298.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": true,
       "image_position": "50% 34%",
       "image_zoom": "1.00"
@@ -1427,7 +1427,7 @@
       "price": 149,
       "image": "/images/ami01299.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 34%",
       "image_zoom": "1.00"
@@ -1442,7 +1442,7 @@
       "price": 139,
       "image": "/images/ami01317.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "75% 50%",
       "image_zoom": "1.00"
@@ -1502,7 +1502,7 @@
       "price": 99,
       "image": "/images/dsc05120.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 76%",
       "image_zoom": "1.00"
@@ -1547,7 +1547,7 @@
       "price": 99,
       "image": "/images/ami01305.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.00"
@@ -1562,7 +1562,7 @@
       "price": 99,
       "image": "/images/ami01309.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.00"
@@ -1592,7 +1592,7 @@
       "price": 69,
       "image": "/images/ami01398.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 84%",
       "image_zoom": "1.00"
@@ -1622,7 +1622,7 @@
       "price": 155,
       "image": "/images/ami01402.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 72%",
       "image_zoom": "1.00"
@@ -1637,7 +1637,7 @@
       "price": 85,
       "image": "/images/ami01322.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "24% 39%",
       "image_zoom": "1.00"
@@ -1652,7 +1652,7 @@
       "price": 89,
       "image": "/images/dsc05113.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 65%",
       "image_zoom": "1.00"
@@ -1667,7 +1667,7 @@
       "price": 85,
       "image": "/images/ami01321.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 20%",
       "image_zoom": "1.00"
@@ -1682,7 +1682,7 @@
       "price": 169,
       "image": "/images/dsc05118.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 61%",
       "image_zoom": "1.00"
@@ -1712,7 +1712,7 @@
       "price": 85,
       "image": "/images/ami01401.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 68%",
       "image_zoom": "1.00"
@@ -1757,7 +1757,7 @@
       "price": 159,
       "image": "/images/ami01324.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 26%",
       "image_zoom": "1.00"
@@ -1772,7 +1772,7 @@
       "price": 139,
       "image": "/images/ami01327.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 26%",
       "image_zoom": "1.00"
@@ -1787,7 +1787,7 @@
       "price": 165,
       "image": "/images/ami01326.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 30%",
       "image_zoom": "1.00"
@@ -1802,7 +1802,7 @@
       "price": 135,
       "image": "/images/ami01365.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": true,
       "image_position": "50% 23%",
       "image_zoom": "1.00"
@@ -1847,7 +1847,7 @@
       "price": 165,
       "image": "/images/ami01352.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 25%",
       "image_zoom": "1.00"
@@ -1862,7 +1862,7 @@
       "price": 149,
       "image": "/images/ami01357.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 22%",
       "image_zoom": "1.00"
@@ -1892,7 +1892,7 @@
       "price": 155,
       "image": "/images/ami01367.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 18%",
       "image_zoom": "1.00"
@@ -1952,7 +1952,7 @@
       "price": 149,
       "image": "/images/ami01357.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 21%",
       "image_zoom": "1.00"
@@ -1967,7 +1967,7 @@
       "price": 145,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.12"
@@ -1997,7 +1997,7 @@
       "price": 219,
       "image": "/images/ami01361.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 32%",
       "image_zoom": "1.00"
@@ -2012,7 +2012,7 @@
       "price": 225,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.12"
@@ -2027,7 +2027,7 @@
       "price": 235,
       "image": "/images/ami01361.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": true,
       "image_position": "50% 35%",
       "image_zoom": "1.00"
@@ -2117,7 +2117,7 @@
       "price": 165,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.10"
@@ -2132,7 +2132,7 @@
       "price": 165,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.10"
@@ -2147,7 +2147,7 @@
       "price": 165,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.10"
@@ -2162,7 +2162,7 @@
       "price": 175,
       "image": "/images/ami01366.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "52% 28%",
       "image_zoom": "1.00"
@@ -2177,7 +2177,7 @@
       "price": 179,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.10"
@@ -2192,7 +2192,7 @@
       "price": 198,
       "image": "/images/ami01366.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": true,
       "image_position": "51% 31%",
       "image_zoom": "1.00"
@@ -2207,7 +2207,7 @@
       "price": 185,
       "image": "/images/ami01376.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "55% 30%",
       "image_zoom": "1.00"
@@ -2237,7 +2237,7 @@
       "price": 185,
       "image": "/images/ami01379.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 31%",
       "image_zoom": "1.00"
@@ -2252,7 +2252,7 @@
       "price": 185,
       "image": "/images/ami01384.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 27%",
       "image_zoom": "1.00"
@@ -2267,7 +2267,7 @@
       "price": 185,
       "image": "/images/ami01388.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 31%",
       "image_zoom": "1.00"
@@ -2282,7 +2282,7 @@
       "price": 195,
       "image": "/images/ami01380.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 29%",
       "image_zoom": "1.00"
@@ -2327,7 +2327,7 @@
       "price": 215,
       "image": "/images/ami01381.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 28%",
       "image_zoom": "1.00"
@@ -2342,7 +2342,7 @@
       "price": 185,
       "image": "/images/ami01389.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 29%",
       "image_zoom": "1.00"
@@ -2432,7 +2432,7 @@
       "price": 169,
       "image": "/images/ami01341.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 42%",
       "image_zoom": "1.00"
@@ -2447,7 +2447,7 @@
       "price": 179,
       "image": "/images/ami01332.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": true,
       "image_position": "50% 38%",
       "image_zoom": "1.00"
@@ -2462,7 +2462,7 @@
       "price": 179,
       "image": "/images/ami01331.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 43%",
       "image_zoom": "1.00"
@@ -2477,7 +2477,7 @@
       "price": 197,
       "image": "/images/ami01333.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 39%",
       "image_zoom": "1.00"
@@ -2492,7 +2492,7 @@
       "price": 197,
       "image": "/images/ami01330.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 37%",
       "image_zoom": "1.00"
@@ -2507,7 +2507,7 @@
       "price": 175,
       "image": "/images/ami01338.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 42%",
       "image_zoom": "1.00"
@@ -2537,7 +2537,7 @@
       "price": 179,
       "image": "/images/ami01344.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 41%",
       "image_zoom": "1.00"
@@ -2552,7 +2552,7 @@
       "price": 179,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.13"
@@ -2567,7 +2567,7 @@
       "price": 175,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.12"
@@ -2582,7 +2582,7 @@
       "price": 175,
       "image": "/images/ami01346.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 40%",
       "image_zoom": "1.00"
@@ -2597,7 +2597,7 @@
       "price": 195,
       "image": "/images/ami01340.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": true,
       "image_position": "50% 39%",
       "image_zoom": "1.00"
@@ -2612,7 +2612,7 @@
       "price": 235,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.00"
@@ -2657,7 +2657,7 @@
       "price": 195,
       "image": "/images/ami01342.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": true,
       "image_position": "50% 37%",
       "image_zoom": "1.00"
@@ -3534,7 +3534,7 @@
       "price": 195,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false
     },
     {
@@ -3547,7 +3547,7 @@
       "price": 235,
       "image": "/images/ami01350.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 42%",
       "image_zoom": "1.00"
@@ -3562,7 +3562,7 @@
       "price": 235,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false
     },
     {
@@ -3575,7 +3575,7 @@
       "price": 195,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false
     },
     {
@@ -3588,7 +3588,7 @@
       "price": 195,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false
     },
     {
@@ -3616,7 +3616,7 @@
       "price": 185,
       "image": "/images/ami01376.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 37%",
       "image_zoom": "1.00"
@@ -3631,7 +3631,7 @@
       "price": 185,
       "image": "/images/ami01376.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 40%",
       "image_zoom": "1.00"
@@ -3646,7 +3646,7 @@
       "price": 165,
       "image": "/images/ami01372.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 39%",
       "image_zoom": "1.00"
@@ -3661,7 +3661,7 @@
       "price": 155,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.12"
@@ -3676,7 +3676,7 @@
       "price": 155,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.12"
@@ -3737,7 +3737,7 @@
       "price": 555,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.17"
@@ -3752,7 +3752,7 @@
       "price": 145,
       "image": "/images/ami01264.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.00"
@@ -3767,7 +3767,7 @@
       "price": 159,
       "image": "/images/ami01262.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.00"
@@ -3782,7 +3782,7 @@
       "price": 185,
       "image": "/images/ami01262.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": true,
       "image_position": "50% 50%",
       "image_zoom": "1.00"
@@ -3797,7 +3797,7 @@
       "price": 239,
       "image": "/images/ami01265.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.00"
@@ -3812,7 +3812,7 @@
       "price": 155,
       "image": "/images/ami01371.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 39%",
       "image_zoom": "1.00"
@@ -3842,7 +3842,7 @@
       "price": 895,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.00"
@@ -3857,7 +3857,7 @@
       "price": 225,
       "image": "/images/dsc05849.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 72%",
       "image_zoom": "1.00"
@@ -3872,7 +3872,7 @@
       "price": 855,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.00"
@@ -4037,7 +4037,7 @@
       "price": 695,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 54%",
       "image_zoom": "1.00"
@@ -4112,7 +4112,7 @@
       "price": 2599,
       "image": "/images/ami01519.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "56% 43%",
       "image_zoom": "1.00"
@@ -4127,7 +4127,7 @@
       "price": 3290,
       "image": "/images/ami01486.jpg",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "50% 50%",
       "image_zoom": "1.00"
@@ -4353,7 +4353,7 @@
       "price": 685,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "image_position": "43% 100%",
       "image_zoom": "1.00"
@@ -4412,7 +4412,7 @@
       "price": 550,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "sections": [
         "main-menu"
@@ -4428,7 +4428,7 @@
       "price": 540,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "sections": [
         "delivery"
@@ -4444,7 +4444,7 @@
       "price": 715,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "sections": [
         "delivery"
@@ -4460,7 +4460,7 @@
       "price": 1375,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "sections": [
         "delivery"
@@ -4476,7 +4476,7 @@
       "price": 615,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "sections": [
         "delivery"
@@ -4492,7 +4492,7 @@
       "price": 925,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "sections": [
         "delivery"
@@ -4508,7 +4508,7 @@
       "price": 1850,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "sections": [
         "delivery"
@@ -4524,7 +4524,7 @@
       "price": 659,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "sections": [
         "delivery"
@@ -4540,7 +4540,7 @@
       "price": 820,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "sections": [
         "delivery"
@@ -4556,7 +4556,7 @@
       "price": 1750,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "sections": [
         "delivery"
@@ -4572,7 +4572,7 @@
       "price": 580,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "sections": [
         "delivery"
@@ -4588,7 +4588,7 @@
       "price": 815,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "sections": [
         "delivery"
@@ -4604,7 +4604,7 @@
       "price": 1590,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "sections": [
         "delivery"
@@ -4620,7 +4620,7 @@
       "price": 65,
       "image": "",
       "video_url": "",
-      "visible": false,
+      "visible": true,
       "featured": false,
       "sections": []
     }
